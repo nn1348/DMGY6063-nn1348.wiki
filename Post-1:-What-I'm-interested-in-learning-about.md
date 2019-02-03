@@ -3,7 +3,7 @@
 
 I’m Nicole, and I’m a first-year student in the IDM program. I am really interested in data visualization. In this class, I want to learn more about how to pull data points into processing to make some kind of visual that people can interact with on the web. 
 
-#####Here are some links that I found intriguing
+##### Here are some links that I found intriguing
 
 ###### <font size="2"> This is not interactive but a interesting visual of the US numbered highway system in numerical order 
 
